@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "test-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "server.js"
+      ],
+      "env": {}
+    }
+  }
+}

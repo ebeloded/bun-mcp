@@ -1,0 +1,41 @@
+{
+  "name": "bun-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for executing TypeScript/JavaScript code using Bun runtime",
+  "main": "server.js",
+  "type": "module",
+  "bin": {
+    "bun-mcp": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bun",
+    "typescript",
+    "javascript",
+    "executor",
+    "runtime",
+    "claude",
+    "ai",
+    "llm"
+  ],
+  "author": "ebeloded",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ebeloded/bun-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ebeloded/bun-mcp/issues"
+  },
+  "homepage": "https://github.com/ebeloded/bun-mcp#readme"
+}
